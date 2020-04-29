@@ -14,3 +14,5 @@ Welcome to the visual-analysis-platform wiki!
 4. 节点的输出连接到其他节点的输入，构成流程图
 5. 选中节点，对节点的参数进行修改
 6. 点击右下角的运行，开始数据分析
+
+无编程平台文档：https://github.com/cutrain/visual-analysis-platform/blob/master/manual.doc?raw=true
